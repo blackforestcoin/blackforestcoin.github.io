@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Forest Coin ($KUCKU)</title>
+<meta name="claude:search" content="Landing page for a Solana meme coin called Black Forest Coin with ticker KUCKU. A misty Romantic-style fir forest at dusk with an animated carved cuckoo clock whose bird wears a red pom-pom hat. Visitors read a short legend, the fair-launch facts and a risk notice, and can switch on generated forest sounds.">
+<meta name="description" content="Black Forest Coin ($KUCKU). The cuckoo from the Black Forest. Fair launch on pump.fun, dev buy disclosed. Meme coin, no utility, no promises.">
+<meta property="og:title" content="Black Forest Coin ($KUCKU)">
+<meta property="og:description" content="The cuckoo from the Black Forest. Fair launch, dev buy disclosed. No promises, just stories.">
+<link rel="icon" type="image/png" href="img/kucku-logo-small.png">
+<link rel="apple-touch-icon" href="img/kucku-logo.png">
+<meta property="og:image" content="img/kucku-logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  =====================================================================
+  HIER EINTRAGEN (nur diesen Block aendern):
+  Lass ein Feld leer (""), dann zeigt die Seite "coming soon".
+  =====================================================================
+-->
+<script>
+  const KUCKU = {
+    contractAddress: "",      // z. B. "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+    pumpFunLink:     "",      // z. B. "https://pump.fun/coin/DEINE_ADRESSE"
+    xLink:           "https://x.com/KUCKU_Venture", // dein X-Account
+    telegramLink:    "https://t.me/+5ynwEIdlUnYzYWVi",      // z. B. "https://t.me/blackforestcoin"
+    devBuySol:       "",      // z. B. "1.5"
+    devBuyPercent:   "",      // z. B. "3.2"
+    devWallet:       "",      // Adresse der Dev-Wallet
+    launchText:      "When the forest is ready", // Launch-Termin
+    // Optional: eigene Audio-Dateien (z. B. CC0 von Freesound) in den Ordner "audio" legen
+    // und hier eintragen. Leer = die Seite erzeugt Musik und Vogelstimmen selbst.
+    musicFile:       "",      // z. B. "audio/music.mp3"
+    birdsFile:       ""       // z. B. "audio/birds.mp3"
+  };
+</script>
+
+<div class="sky" aria-hidden="true"></div>
+<div class="fog" aria-hidden="true">
+  <div class="fog-layer f1"></div>
+  <div class="fog-layer f2"></div>
+  <div class="fog-layer f3"></div>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="#"><img src="img/kucku-logo-small.png" alt="" width="36" height="36">Black Forest Coin <span>$KUCKU</span></a>
+  <nav>
+    <a href="#tale">Tale</a>
+    <a href="#foundling">Foundling</a>
+    <a href="#book">The book</a>
+    <a href="#launch">Fair launch</a>
+    <a href="#links">Links</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Somewhere deep in the Black Forest</p>
+      <h1>Black Forest Coin</h1>
+      <p class="ticker">$KUCKU</p>
+      <p class="lead">Before dawn the fog rolls over the hills like a slow grey sea. Deep in the firs hangs a clock older than the village. Tick. Tick. The cuckoo is waking up.</p>
+      <p style="margin:24px 0 -10px;color:var(--gold);font-weight:600">Launch: When the forest is ready</p>
+      <div class="ca-box">
+        <span class="ca-label">CA</span>
+        <code id="ca">coming soon</code>
+        <button id="copy" type="button" hidden>Copy</button>
+      </div>
+      <div class="buttons">
+        <a class="btn primary" id="btn-pump" href="#" data-missing="pump.fun link coming soon">Open on pump.fun</a>
+        <a class="btn" id="btn-x" href="#" data-missing="X coming soon">X</a>
+        <a class="btn" id="btn-tg" href="#" data-missing="Telegram coming soon">Telegram</a>
+      </div>
+    </div>
+
+    <div class="clock-wrap">
+      <img class="hero-coin" id="clock" src="img/kucku-logo-web.jpg" alt="The $KUCKU coin: a cuckoo in a red Bollenhut calling from a carved cuckoo clock" width="800" height="800">
+      <div class="bubble" id="bubble" aria-live="polite">Kuckuck!</div>
+      <p class="hint">Click the cuckoo</p>
+    </div>
+  </section>
+
+  <section id="tale" class="panel">
+    <h2>The tale of the clockmaker</h2>
+    <p>In a village no map remembers, an old clockmaker carved clocks for every house. One of them he never sold. Inside sat a small bird wearing a red pom-pom hat, the Bollenhut of the valleys.</p>
+    <p>He said it would call for anyone lost in the fog. When he died, the clock vanished. But on foggy nights, hikers on the high ridges still hear it: one call, every hour, somewhere between the trees.</p>
+    <p class="quiet">Some say the cuckoo is only a story. Others leave a crumb of cherry cake on the windowsill, just in case.</p>
+  </section>
+
+  <section id="foundling" class="panel foundling">
+    <figure class="foundling-img" id="foundling-fig">
+      <!-- Bild aus ChatGPT als img/foundling.jpg hochladen. Fehlt es, bleibt der Platz einfach leer. -->
+      <img id="foundling-img" src="img/foundling.jpg" alt="A small cuckoo in an oversized red pom-pom hat stands alone in the fog of a village square, holding a sealed letter" width="800" height="1000" loading="lazy">
+    </figure>
+    <div>
+      <h2>The foundling</h2>
+      <p>On a grey morning in 1828, a small bird stood in the fog at the edge of the village square. Nobody had seen him arrive. He wore a red pom-pom hat far too big for him and held a sealed letter in his claws. It said only: <em>&ldquo;Take care of him. He belongs to the forest.&rdquo;</em></p>
+      <p>He knew one word: <strong>Kuckuck</strong>. Some whispered he was the lost heir of an old clockmaker&rsquo;s house. Others said he had grown up in the dark inside a clock and had never seen the sun.</p>
+      <p class="quiet">But that is the way of the cuckoo. He is always born in someone else&rsquo;s nest. The forest raised him, the village took him in, and every hour he still calls out, as if asking who he is.</p>
+    </div>
+  </section>
+
+  <section id="book" class="panel">
+    <p class="eyebrow">Now open</p>
+    <h2>The clockmaker&rsquo;s book</h2>
+    <p>When the clock vanished, a book was left on the clockmaker&rsquo;s bench. Its pages are blank. On the cover, in faded ink: <em>&ldquo;For those who call back.&rdquo;</em></p>
+    <p>The first 100 who call back get their name and number in it. Reply <strong>&ldquo;Kuckuck! Write me in the book&rdquo;</strong> to @KUCKU_Venture on X, or call it out in our Telegram group.</p>
+    <!-- BUCH: neue Namen hier eintragen, eine Zeile pro Name, nur mit Zustimmung, z. B.
+         <li>@name</li>
+         Die Nummer entsteht automatisch. Beim ersten Namen die Zeile "Page one is still blank" loeschen. -->
+    <ol class="rules">
+    </ol>
+    <p class="quiet">Page one is still blank. Who is awake?</p>
+    <p class="warn">No coins, no prizes, no early access. Just a place in the forest. Your name is only added if you ask for it, and removed whenever you want.</p>
+  </section>
+
+  <section id="launch" class="panel">
+    <h2>Fair launch, out in the open</h2>
+    <div class="facts">
+      <div class="fact"><span class="k">Name</span><span class="v">Black Forest Coin</span></div>
+      <div class="fact"><span class="k">Ticker</span><span class="v">$KUCKU</span></div>
+      <div class="fact"><span class="k">Chain</span><span class="v">Solana, via pump.fun</span></div>
+      <div class="fact"><span class="k">Launch</span><span class="v" id="launch-text">coming soon</span></div>
+      <div class="fact"><span class="k">Dev buy</span><span class="v" id="devbuy">disclosed at launch</span></div>
+      <div class="fact"><span class="k">Dev wallet</span><span class="v mono" id="devwallet">disclosed at launch</span></div>
+    </div>
+    <video id="launch-video" src="img/kucku_when_the_forest_is_ready.mp4" muted loop playsinline controls preload="none"
+      aria-label="KUCKU launch on pump.fun: when the forest is ready"
+      style="display:block;width:min(520px,100%);aspect-ratio:1;margin:0 auto 24px;border-radius:12px;background:#07130d"></video>
+    <script>new IntersectionObserver(e => { const v = e[0].target; e[0].isIntersecting ? v.play().catch(() => {}) : v.pause(); }).observe(document.getElementById("launch-video"));</script>
+    <ul class="rules">
+      <li>One public dev buy when the coin is created. No other wallets, no bundles.</li>
+      <li>No paid shills, no call groups, no fake volume.</li>
+      <li>If the dev ever sells, it is announced in Telegram first, with amount and reason.</li>
+      <li>No roadmap, no price targets. Just stories, memes and the forest.</li>
+    </ul>
+  </section>
+
+  <section id="links" class="panel">
+    <h2>Find the clock</h2>
+    <p>Daily tales on X. The tale of the day lands in Telegram first.</p>
+    <div class="buttons">
+      <a class="btn" id="btn-x2" href="#" data-missing="X coming soon">Follow on X</a>
+      <a class="btn" id="btn-tg2" href="#" data-missing="Telegram coming soon">Join Telegram</a>
+    </div>
+    <p class="warn">Telegram admins never DM first. Always check the contract address on this page.</p>
+  </section>
+
+  <section class="panel disclaimer">
+    <h2>Read this first</h2>
+    <p><strong>Meme coin, no utility, no promises.</strong> $KUCKU has no intrinsic value, no team behind it beyond one creator, and no expectation of financial return. Prices of meme coins can drop to zero within minutes. Only buy what you can afford to lose completely. Nothing on this page is financial advice.</p>
+    <p>Black Forest Coin is a fan project about the stories and landscape of the Black Forest. It is not affiliated with any company, brand or region.</p>
+  </section>
+</main>
+
+<button class="sound" id="sound" type="button" aria-pressed="false">Sound off</button>
+
+<footer>
+  <span>Black Forest Coin $KUCKU</span>
+  <a href="impressum.html">Legal &amp; Privacy</a>
+</footer>
+
+<script src="script.js"></script>
+<script src="sound.js"></script>
+</body>
+</html>
