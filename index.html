@@ -129,7 +129,7 @@
     <a href="#faq">FAQ</a>
     <a href="#links">Links</a>
   </nav>
-  <button class="sound" id="sound" type="button" aria-pressed="false">Sound off</button>
+  <button class="sound sound-hint" id="sound" type="button" aria-pressed="false" aria-label="Turn on forest sound">Sound off</button>
 </header>
 
 <main>
@@ -139,6 +139,19 @@
       <h1>Black Forest Coin</h1>
       <p class="ticker">$KUCKU</p>
       <p class="lead">Before dawn the fog rolls over the hills like a slow grey sea. Deep in the firs hangs a clock that nobody has wound since 1849. Tick. Tick. The cuckoo is waking up.</p>
+      <button class="sound-callout" id="sound-callout" type="button" aria-pressed="false" aria-controls="sound" aria-label="Turn on Sound — Step into the Schwarzwald">
+        <span class="sound-callout-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4.5 10v4h3.2L12 17.2V6.8L7.7 10H4.5z"/>
+            <path d="M15.4 9.4a3.4 3.4 0 0 1 0 5.2"/>
+            <path d="M17.8 7.4a6.2 6.2 0 0 1 0 9.2"/>
+          </svg>
+        </span>
+        <span class="sound-callout-copy">
+          <span class="sound-callout-title">Turn on Sound</span>
+          <span class="sound-callout-sub">Step into the Schwarzwald</span>
+        </span>
+      </button>
       <p style="margin:24px 0 -10px;color:var(--gold);font-weight:600">Launch: When the forest is ready</p>
       <div class="ca-box">
         <span class="ca-label">CA</span>

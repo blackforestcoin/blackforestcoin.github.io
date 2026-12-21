@@ -9,7 +9,11 @@
   "use strict";
   var cfg = (typeof KUCKU !== "undefined") ? KUCKU : {};
   var btn = document.getElementById("sound");
+  var callout = document.getElementById("sound-callout");
+  var calloutTitle = callout ? callout.querySelector(".sound-callout-title") : null;
+  var calloutSub = callout ? callout.querySelector(".sound-callout-sub") : null;
   var clock = document.getElementById("clock");
+  var settleTimer = null;
   if (!btn) return;
 
   var ctx = null, master = null, reverb = null, on = false;
@@ -197,10 +201,38 @@
     }
   }
 
-  btn.addEventListener("click", function () {
-    if (on) stop(); else start();
+  function syncUi() {
     btn.textContent = on ? "Sound on" : "Sound off";
     btn.setAttribute("aria-pressed", on ? "true" : "false");
+    btn.setAttribute("aria-label", on ? "Turn off forest sound" : "Turn on forest sound");
     btn.classList.toggle("active", on);
-  });
+    btn.classList.toggle("sound-hint", !on);
+    if (!callout) return;
+    callout.setAttribute("aria-pressed", on ? "true" : "false");
+    callout.classList.toggle("is-on", on);
+    callout.classList.remove("is-settled");
+    if (calloutTitle) calloutTitle.textContent = on ? "Sound On" : "Turn on Sound";
+    if (calloutSub) calloutSub.textContent = on ? "The Schwarzwald is awake" : "Step into the Schwarzwald";
+    callout.setAttribute("aria-label", on
+      ? "Sound On — turn forest sound off"
+      : "Turn on Sound — Step into the Schwarzwald");
+    clearTimeout(settleTimer);
+    if (on) {
+      settleTimer = setTimeout(function () {
+        if (!on || !callout) return;
+        callout.classList.add("is-settled");
+        if (calloutTitle) calloutTitle.textContent = "Sound On";
+        callout.setAttribute("aria-label", "Sound On — turn forest sound off");
+      }, 2800);
+    }
+  }
+
+  function toggle() {
+    if (on) stop(); else start();
+    syncUi();
+  }
+
+  btn.addEventListener("click", toggle);
+  if (callout) callout.addEventListener("click", toggle);
+  syncUi();
 })();
