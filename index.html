@@ -232,6 +232,11 @@
     <p>Most days off, you’ll find me hiking steep trails, riding a mountain bike through the woods, or heading out with nothing more than a tent, a backpack, and a small camp stove. I practice Zen meditation, and the forest teaches the same lesson: slow down, stay grounded, don’t chase noise.</p>
     <p>That’s why we built <strong>$KUCKU</strong> the way we did. Crypto moves fast and loud, full of five-minute cashgrabs and devs who vanish at the first red candle. We wanted the exact opposite — a small piece of real Black Forest folklore, crafted with patience, transparent from day one, and steady enough to sit through any storm.</p>
     <p class="behind-signoff"><em>Keep it simple. Stay rooted. Kuckuck!</em> 🌲🕰️</p>
+    <p class="gallery-entry">
+      <button type="button" class="gallery-trigger" id="gallery-open" aria-haspopup="dialog" aria-controls="forest-gallery" aria-expanded="false">
+        Step into the Forest · Gallery (11 photos)
+      </button>
+    </p>
   </section>
 
   <section id="launch" class="panel">
@@ -307,7 +312,69 @@
   <a href="impressum.html">Legal &amp; Privacy</a>
 </footer>
 
+<div class="forest-gallery" id="forest-gallery" hidden>
+  <div class="forest-gallery-backdrop" data-gallery-close></div>
+  <div class="forest-gallery-dialog" role="dialog" aria-modal="true" aria-labelledby="forest-gallery-title" tabindex="-1">
+    <div class="forest-gallery-head">
+      <div>
+        <p class="eyebrow">Only for those who want to explore</p>
+        <h2 id="forest-gallery-title">Schwarzwald gallery</h2>
+      </div>
+      <button type="button" class="forest-gallery-close" data-gallery-close aria-label="Close gallery">Close</button>
+    </div>
+    <div class="forest-gallery-grid">
+      <button type="button" class="gallery-thumb" data-index="0">
+        <img src="img/gallery/forest-01.jpg" alt="Mist rising over the firs" width="1200" height="1600" loading="lazy">
+      </button>
+      <button type="button" class="gallery-thumb" data-index="1">
+        <img src="img/gallery/forest-02.jpg" alt="Winter trail in deep snow" width="1600" height="1200" loading="lazy">
+      </button>
+      <button type="button" class="gallery-thumb" data-index="2">
+        <img src="img/gallery/forest-03.jpg" alt="Snow-laden path between the trees" width="1200" height="1600" loading="lazy">
+      </button>
+      <button type="button" class="gallery-thumb" data-index="3">
+        <img src="img/gallery/forest-04.jpg" alt="Ferns under a summer sky" width="1600" height="1200" loading="lazy">
+      </button>
+      <button type="button" class="gallery-thumb" data-index="4">
+        <img src="img/gallery/forest-05.jpg" alt="Camp in the quiet woods" width="1600" height="1200" loading="lazy">
+      </button>
+      <button type="button" class="gallery-thumb" data-index="5">
+        <img src="img/gallery/forest-06.jpg" alt="A red bench in the clearing" width="1600" height="1200" loading="lazy">
+      </button>
+      <button type="button" class="gallery-thumb" data-index="6">
+        <img src="img/gallery/forest-07.jpg" alt="A quiet trail into the green" width="1200" height="1600" loading="lazy">
+      </button>
+      <button type="button" class="gallery-thumb" data-index="7">
+        <img src="img/gallery/forest-08.jpg" alt="Sunlight through the tall trees" width="1200" height="1600" loading="lazy">
+      </button>
+      <button type="button" class="gallery-thumb" data-index="8">
+        <img src="img/gallery/forest-09.jpg" alt="Hills of firs under a high sky" width="1600" height="1200" loading="lazy">
+      </button>
+      <button type="button" class="gallery-thumb" data-index="9">
+        <img src="img/gallery/forest-10.jpg" alt="Golden light over layered ridges" width="1600" height="1200" loading="lazy">
+      </button>
+      <button type="button" class="gallery-thumb" data-index="10">
+        <img src="img/gallery/forest-11.jpg" alt="Distant lights beyond the dark trees" width="1600" height="1200" loading="lazy">
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="forest-lightbox" id="forest-lightbox" hidden>
+  <div class="forest-lightbox-backdrop" data-lightbox-close></div>
+  <div class="forest-lightbox-stage" role="dialog" aria-modal="true" aria-labelledby="forest-lightbox-caption" tabindex="-1">
+    <button type="button" class="forest-lightbox-close" data-lightbox-close aria-label="Close photo">Close</button>
+    <button type="button" class="forest-lightbox-nav prev" id="lightbox-prev" aria-label="Previous photo">‹</button>
+    <figure class="forest-lightbox-figure">
+      <img id="forest-lightbox-img" alt="">
+      <figcaption id="forest-lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="forest-lightbox-nav next" id="lightbox-next" aria-label="Next photo">›</button>
+  </div>
+</div>
+
 <script src="script.js"></script>
 <script src="sound.js"></script>
+<script src="gallery.js"></script>
 </body>
 </html>
