@@ -15,6 +15,11 @@
     { src: "img/gallery/forest-11.jpg", caption: "Distant lights beyond the dark trees" }
   ];
 
+  var PAINTINGS = [
+    { src: "img/clockmaker-house-outside.jpg", caption: "Deep in the Schwarzwald mist — one candle, scarce firewood, and quiet devotion." },
+    { src: "img/clockmaker-workshop-inside.jpg", caption: "49 clocks crafted with patience since 1828. Silent since 1849 — waiting until the forest is ready." }
+  ];
+
   var openBtn = document.getElementById("gallery-open");
   var gallery = document.getElementById("forest-gallery");
   var dialog = gallery ? gallery.querySelector(".forest-gallery-dialog") : null;
@@ -24,10 +29,13 @@
   var lightboxCaption = document.getElementById("forest-lightbox-caption");
   var prevBtn = document.getElementById("lightbox-prev");
   var nextBtn = document.getElementById("lightbox-next");
-  if (!openBtn || !gallery || !dialog || !lightbox || !lightboxImg) return;
+  var paintingButtons = document.querySelectorAll(".clockmaker-zoom");
+  if (!lightbox || !lightboxImg || !lightboxStage) return;
 
   var lastFocus = null;
   var currentIndex = 0;
+  var currentAlbum = PHOTOS;
+  var currentSource = "gallery";
   var touchStartX = 0;
   var touchStartY = 0;
   var galleryOpen = false;
@@ -61,6 +69,7 @@
   }
 
   function openGallery() {
+    if (!gallery || !dialog || !openBtn) return;
     lastFocus = document.activeElement;
     gallery.hidden = false;
     galleryOpen = true;
@@ -70,6 +79,7 @@
   }
 
   function closeGallery() {
+    if (!gallery || !openBtn) return;
     if (lightboxOpen) closeLightbox(false);
     gallery.hidden = true;
     galleryOpen = false;
@@ -79,17 +89,20 @@
   }
 
   function showPhoto(index) {
-    currentIndex = (index + PHOTOS.length) % PHOTOS.length;
-    var photo = PHOTOS[currentIndex];
+    currentIndex = (index + currentAlbum.length) % currentAlbum.length;
+    var photo = currentAlbum[currentIndex];
     lightboxImg.src = photo.src;
     lightboxImg.alt = photo.caption;
     lightboxCaption.textContent = photo.caption;
   }
 
-  function openLightbox(index) {
+  function openLightbox(index, album, source) {
+    currentAlbum = album;
+    currentSource = source;
     showPhoto(index);
     lightbox.hidden = false;
     lightboxOpen = true;
+    setLocked(true);
     lightboxStage.focus();
   }
 
@@ -98,35 +111,49 @@
     lightboxOpen = false;
     lightboxImg.removeAttribute("src");
     if (restoreThumb !== false) {
-      var thumb = gallery.querySelector('.gallery-thumb[data-index="' + currentIndex + '"]');
-      if (thumb) thumb.focus();
-      else dialog.focus();
+      if (currentSource === "gallery" && gallery) {
+        var thumb = gallery.querySelector('.gallery-thumb[data-index="' + currentIndex + '"]');
+        if (thumb) thumb.focus();
+        else if (dialog) dialog.focus();
+      } else if (lastFocus && typeof lastFocus.focus === "function") {
+        lastFocus.focus();
+      }
     }
+    if (!galleryOpen) setLocked(false);
   }
 
   function step(delta) {
     showPhoto(currentIndex + delta);
   }
 
-  openBtn.addEventListener("click", openGallery);
+  if (openBtn && gallery && dialog) {
+    openBtn.addEventListener("click", openGallery);
 
-  gallery.addEventListener("click", function (event) {
-    if (event.target.closest("[data-gallery-close]")) {
-      closeGallery();
-      return;
-    }
-    var thumb = event.target.closest(".gallery-thumb");
-    if (thumb) openLightbox(Number(thumb.getAttribute("data-index")));
+    gallery.addEventListener("click", function (event) {
+      if (event.target.closest("[data-gallery-close]")) {
+        closeGallery();
+        return;
+      }
+      var thumb = event.target.closest(".gallery-thumb");
+      if (thumb) openLightbox(Number(thumb.getAttribute("data-index")), PHOTOS, "gallery");
+    });
+  }
+
+  Array.prototype.forEach.call(paintingButtons, function (btn) {
+    btn.addEventListener("click", function () {
+      lastFocus = btn;
+      openLightbox(Number(btn.getAttribute("data-painting")), PAINTINGS, "paintings");
+    });
   });
 
   lightbox.addEventListener("click", function (event) {
     if (event.target.closest("[data-lightbox-close]")) closeLightbox();
   });
-  prevBtn.addEventListener("click", function () { step(-1); });
-  nextBtn.addEventListener("click", function () { step(1); });
+  if (prevBtn) prevBtn.addEventListener("click", function () { step(-1); });
+  if (nextBtn) nextBtn.addEventListener("click", function () { step(1); });
 
   document.addEventListener("keydown", function (event) {
-    if (!galleryOpen) return;
+    if (!galleryOpen && !lightboxOpen) return;
     if (event.key === "Escape") {
       event.preventDefault();
       if (lightboxOpen) closeLightbox();
