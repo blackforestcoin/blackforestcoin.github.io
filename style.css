@@ -140,6 +140,33 @@ h1 {
 .panel p { color: #d3d7ca; }
 .coin { display: block; width: min(260px, 70%); height: auto; margin: -100px auto 20px; border-radius: 50%; box-shadow: 0 20px 50px #000c, 0 0 40px #c9a24a33; }
 
+.clockmaker-house { max-width: 1080px; }
+.clockmaker-house h2 { line-height: 1.2; }
+.clockmaker-pair {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px; margin-top: 22px;
+}
+.clockmaker-canvas { margin: 0; }
+.clockmaker-zoom {
+  display: block; width: 100%; padding: 0; cursor: pointer;
+  background: #07130d; border: 6px solid #3a2414; outline: 2px solid var(--gold);
+  border-radius: 10px; overflow: hidden;
+  box-shadow: 0 16px 40px #000b;
+}
+.clockmaker-zoom img {
+  display: block; width: 100%; height: auto;
+  transition: transform .35s ease, filter .35s ease;
+}
+.clockmaker-zoom:hover img { transform: scale(1.03); filter: brightness(1.06); }
+.clockmaker-zoom:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+.clockmaker-canvas figcaption {
+  margin-top: 12px; font-family: var(--serif); font-style: italic;
+  color: var(--muted); font-size: .98rem; line-height: 1.45;
+}
+@media (max-width: 820px) {
+  .clockmaker-pair { grid-template-columns: 1fr; gap: 26px; }
+}
+
 .foundling { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 28px; align-items: center; max-width: 980px; }
 .foundling-img { margin: 0; }
 .foundling-img img { width: 100%; height: auto; border-radius: 10px; border: 6px solid #3a2414; outline: 2px solid var(--gold); box-shadow: 0 16px 40px #000b; display: block; }
