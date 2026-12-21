@@ -182,7 +182,6 @@ h1 {
 .rules { padding-left: 20px; margin: 0; }
 .rules li { margin: 6px 0; }
 .warn { font-size: .9rem; color: var(--muted) !important; margin-top: 18px; }
-.disclaimer { border-color: #d6282855; }
 .panel a { color: var(--gold); }
 .pledge { max-width: 980px; }
 .pledge h2 { line-height: 1.2; }
