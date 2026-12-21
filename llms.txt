@@ -17,7 +17,7 @@ Built in the mist, kept in plain sight. Before $KUCKU leaves the forest, this is
 - **Fair launch on pump.fun:** No presale, no private allocation, no insider wallets. Everyone steps onto the same curve.
 - **Transparent dev buy:** One dev buy of 1.1–1.2 SOL (strictly under 5% of supply) on launch day. We publish the dev wallet openly so anyone can watch every move in real time.
 - **Zero curve sells and earned trust:** 100% of the dev bag stays untouched on the bonding curve. No artificial third-party locks. Watch the wallet live.
-- **Funded by Creator Fees, not dumps:** Ongoing craft and official visibility (such as DexScreener updates) are funded through standard pump.fun Creator Fees, never by dumping dev tokens on holders.
+- **Funded by Creator Fees, not dumps:** Ongoing work — artwork, website upkeep, and official listings and visibility as the project grows — is funded through standard pump.fun Creator Fees. We do not sell dev tokens to fund the project.
 - **No paid shills, no fake hype:** No bought followers, no paid KOL pumps, no price promises. Just Schwarzwald lore, clear rules, and organic community growth.
 - **Official channels only:** The Contract Address (CA) is forged on launch day and shared exclusively via @KUCKU_Venture, our official Telegram, and https://blackforestcoin.github.io. Admins never DM first.
 
