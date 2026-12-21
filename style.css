@@ -53,6 +53,7 @@ body {
   display: flex; justify-content: space-between; align-items: center;
   padding: 18px 5vw; gap: 16px; flex-wrap: wrap;
 }
+.topbar .sound { margin-left: auto; }
 .brand { font-family: var(--serif); font-size: 1.2rem; color: var(--ink); text-decoration: none; }
 .brand img { width: 36px; height: 36px; border-radius: 50%; vertical-align: middle; margin-right: 10px; }
 .brand span { color: var(--gold); margin-left: 6px; }
@@ -154,10 +155,44 @@ h1 {
 .rules li { margin: 6px 0; }
 .warn { font-size: .9rem; color: var(--muted) !important; margin-top: 18px; }
 .disclaimer { border-color: #d6282855; }
+.panel a { color: var(--gold); }
+.pledge { max-width: 980px; }
+.pledge h2 { line-height: 1.2; }
+.pledge-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px; margin: 20px 0 8px;
+}
+.pledge-card {
+  background: #00000033; border: 1px solid #ffffff10; border-radius: 10px;
+  padding: 16px 16px 14px;
+}
+.pledge-card h3 {
+  font-family: var(--serif); font-weight: normal; font-size: 1.15rem;
+  margin: 0 0 8px; color: var(--gold);
+}
+.pledge-card p { margin: 0; font-size: .95rem; }
+.pledge-signoff {
+  font-family: var(--serif); font-size: 1.25rem; color: var(--gold) !important;
+  margin: 18px 0 0; text-align: right;
+}
+.faq-list { display: grid; gap: 14px; margin-top: 8px; }
+.faq-item {
+  background: #00000033; border: 1px solid #ffffff10; border-radius: 10px;
+  padding: 14px 16px;
+}
+.faq-item h3 {
+  font-family: var(--serif); font-weight: normal; font-size: 1.15rem;
+  margin: 0 0 8px; color: var(--ink);
+}
+.faq-item p { margin: 0; }
+@media (max-width: 820px) {
+  .pledge-grid { grid-template-columns: 1fr; }
+  .pledge-signoff { text-align: left; }
+}
 
 footer {
   display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
-  padding: 24px 5vw; color: var(--muted); font-size: .9rem;
+  padding: 24px max(5vw, 150px) 28px 5vw; color: var(--muted); font-size: .9rem;
   background: #050d09dd;
 }
 footer a { color: var(--muted); }
@@ -190,7 +225,16 @@ footer a { color: var(--muted); }
   .clock-wrap { order: -1; }
   .clock { width: min(260px, 70vw); }
   nav a { margin-left: 12px; }
+  nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 0; }
   .panel { padding: 24px 20px; }
+  footer { padding: 20px 5vw 28px; }
+  .topbar .brand { order: 1; }
+  .topbar .sound { order: 2; margin-left: auto; }
+  .topbar nav { order: 3; width: 100%; }
+  .sound {
+    position: relative; right: auto; bottom: auto;
+    padding: 8px 12px 8px 30px; font-size: .82rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
