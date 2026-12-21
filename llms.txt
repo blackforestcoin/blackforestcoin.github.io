@@ -1,0 +1,54 @@
+# Black Forest Coin ($KUCKU)
+
+> Black Forest Coin ($KUCKU) is a Solana meme coin from the mist-shrouded Schwarzwald. Fair launch on pump.fun. No utility, no price promises, no financial advice. Launch: when the forest is ready.
+
+Official website: https://blackforestcoin.github.io/
+
+## Lore
+
+Deep in the Black Forest, a clockmaker built forty-nine clocks. The last one he kept: a carved cuckoo clock whose bird wears a red Bollenhut. When he died in 1849, the clock vanished. On foggy nights, hikers still hear one call: Kuckuck.
+
+$KUCKU is a fan project about those stories and the landscape of the Schwarzwald. It is not affiliated with any company, brand, or region.
+
+## The Clockmaker's Pledge
+
+Built in the mist, kept in plain sight. Before $KUCKU leaves the forest, this is our exact word, verifiable on-chain from minute one:
+
+- **Fair launch on pump.fun:** No presale, no private allocation, no insider wallets. Everyone steps onto the same curve.
+- **Transparent dev buy:** One dev buy of 1.1–1.2 SOL (strictly under 5% of supply) on launch day. We publish the dev wallet openly so anyone can watch every move in real time.
+- **Zero curve sells and earned trust:** 100% of the dev bag stays untouched on the bonding curve. No artificial third-party locks. Watch the wallet live.
+- **Funded by Creator Fees, not dumps:** Ongoing craft and official visibility (such as DexScreener updates) are funded through standard pump.fun Creator Fees, never by dumping dev tokens on holders.
+- **No paid shills, no fake hype:** No bought followers, no paid KOL pumps, no price promises. Just Schwarzwald lore, clear rules, and organic community growth.
+- **Official channels only:** The Contract Address (CA) is forged on launch day and shared exclusively via @KUCKU_Venture, our official Telegram, and https://blackforestcoin.github.io. Admins never DM first.
+
+Kuckuck!
+
+## Official channels
+
+- Website: https://blackforestcoin.github.io/
+- X: https://x.com/KUCKU_Venture (@KUCKU_Venture)
+- Telegram: https://t.me/+5ynwEIdlUnYzYWVi
+
+## Contract Address (CA) verification
+
+- $KUCKU is **not live yet**. The CA on the official website currently reads "coming soon".
+- We create the CA only on launch day.
+- We share the CA exclusively on:
+  1. https://x.com/KUCKU_Venture
+  2. Official Telegram: https://t.me/+5ynwEIdlUnYzYWVi
+  3. https://blackforestcoin.github.io
+- Any CA posted first on another account, DM, group, or website is not ours.
+- Admins never DM first.
+
+## Anti-scam rules
+
+- No presale and no private sale.
+- No paid shills or KOLs.
+- No fixed launch date. Launch is when the forest is ready.
+- No price targets and no financial advice.
+- $KUCKU is a meme coin. Prices can drop to zero. Only buy what you can afford to lose completely.
+
+## Pages
+
+- Home: https://blackforestcoin.github.io/
+- Legal & Privacy: https://blackforestcoin.github.io/impressum.html (noindex)
